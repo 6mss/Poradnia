@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ACTIV – Niepubliczna Poradnia Psychologiczno-Pedagogiczna</title>
+<meta name="description" content="Wczesne wspomaganie rozwoju dziecka, terapia, diagnoza i rehabilitacja. Niepubliczna Poradnia Psychologiczno-Pedagogiczna ACTIV, ul. Miłkowskiego.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@600;700&family=Nunito:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--teal:#1f8a82;--teal-d:#14625c;--mint:#e6f4f1;--sun:#f6b94c;--coral:#ef7f6a;--ink:#23393b;--muted:#5d7173;--bg:#fbfaf6;--card:#fff;--r:22px}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:'Nunito',system-ui,sans-serif;color:var(--ink);background:var(--bg);line-height:1.65;overflow-x:hidden}
+h1,h2,h3{font-family:'Fraunces',Georgia,serif;line-height:1.2}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1120px;margin:0 auto;padding:0 22px}
+section{padding:90px 0;position:relative}
+.tag{display:inline-block;background:var(--mint);color:var(--teal-d);font-weight:700;font-size:.85rem;padding:5px 14px;border-radius:99px;margin-bottom:14px}
+h2{font-size:clamp(1.9rem,4vw,2.6rem);margin-bottom:14px}
+.lead{color:var(--muted);max-width:640px;margin-bottom:44px}
+/* nav */
+nav{position:fixed;top:0;left:0;right:0;z-index:50;transition:.3s;padding:14px 0}
+nav.s{background:rgba(251,250,246,.92);backdrop-filter:blur(10px);box-shadow:0 2px 20px rgba(0,0,0,.06);padding:8px 0}
+nav .wrap{display:flex;align-items:center;justify-content:space-between}
+.logo{font-family:'Fraunces',serif;font-weight:700;font-size:1.6rem;color:var(--teal-d)}
+.logo span{color:var(--coral)}
+.links{display:flex;gap:26px;align-items:center;font-weight:600}
+.links a:not(.btn){position:relative}
+.links a:not(.btn)::after{content:"";position:absolute;left:0;bottom:-4px;height:2px;width:0;background:var(--coral);transition:.3s}
+.links a:not(.btn):hover::after{width:100%}
+.burger{display:none;background:none;border:0;font-size:1.8rem;color:var(--teal-d);cursor:pointer}
+.btn{display:inline-block;background:var(--teal);color:#fff;padding:13px 28px;border-radius:99px;font-weight:700;transition:.3s;box-shadow:0 8px 20px rgba(31,138,130,.28)}
+.btn:hover{background:var(--teal-d);transform:translateY(-3px)}
+.btn.o{background:transparent;color:var(--teal-d);box-shadow:inset 0 0 0 2px var(--teal)}
+.btn.o:hover{background:var(--teal);color:#fff}
+/* hero */
+.hero{min-height:100vh;display:flex;align-items:center;padding-top:110px;background:linear-gradient(160deg,#e6f4f1 0%,#fbfaf6 60%)}
+.blob{position:absolute;border-radius:50%;filter:blur(8px);opacity:.55;animation:float 12s ease-in-out infinite}
+.b1{width:340px;height:340px;background:var(--sun);top:8%;right:-80px}
+.b2{width:220px;height:220px;background:var(--coral);bottom:8%;left:-60px;animation-delay:-4s}
+.b3{width:140px;height:140px;background:#9fd8cf;top:30%;left:42%;animation-delay:-8s}
+@keyframes float{0%,100%{transform:translate(0,0) scale(1)}50%{transform:translate(24px,-34px) scale(1.08)}}
+.hero .wrap{position:relative;z-index:2;display:grid;grid-template-columns:1.2fr .8fr;gap:40px;align-items:center}
+.hero h1{font-size:clamp(2.3rem,5.5vw,3.8rem);margin-bottom:20px}
+.hero h1 em{color:var(--coral);font-style:normal}
+.hero p{color:var(--muted);font-size:1.15rem;margin-bottom:30px;max-width:520px}
+.cta{display:flex;gap:14px;flex-wrap:wrap}
+.hv{position:relative;height:380px}
+.hv .c{position:absolute;background:#fff;border-radius:var(--r);padding:20px 24px;box-shadow:0 18px 40px rgba(20,98,92,.15);font-weight:700;animation:bob 6s ease-in-out infinite}
+.hv .c i{font-style:normal;font-size:2rem;display:block}
+.hv .c:nth-child(1){top:0;left:10%}
+.hv .c:nth-child(2){top:34%;right:0;animation-delay:-2s}
+.hv .c:nth-child(3){bottom:0;left:20%;animation-delay:-4s}
+@keyframes bob{0%,100%{transform:translateY(0) rotate(-2deg)}50%{transform:translateY(-16px) rotate(2deg)}}
+/* stats */
+.stats{padding:0;margin-top:-40px;z-index:5}
+.sg{background:var(--teal);color:#fff;border-radius:28px;display:grid;grid-template-columns:repeat(4,1fr);gap:10px;padding:34px 20px;text-align:center;box-shadow:0 20px 40px rgba(20,98,92,.25)}
+.sg b{font-family:'Fraunces',serif;font-size:2.4rem;display:block}
+/* cards */
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:24px}
+.card{background:var(--card);border-radius:var(--r);padding:30px;box-shadow:0 6px 24px rgba(0,0,0,.05);transition:.35s;border:1px solid #eef0ec}
+.card:hover{transform:translateY(-8px);box-shadow:0 20px 40px rgba(31,138,130,.16)}
+.ico{width:56px;height:56px;border-radius:16px;background:var(--mint);display:grid;place-items:center;font-size:1.7rem;margin-bottom:16px;transition:.35s}
+.card:hover .ico{background:var(--sun);transform:rotate(-8deg) scale(1.1)}
+.card h3{font-size:1.25rem;margin-bottom:8px}
+.card p{color:var(--muted);font-size:.97rem}
+/* early support */
+.alt{background:var(--mint)}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:50px;align-items:start}
+.steps{counter-reset:s;list-style:none}
+.steps li{counter-increment:s;background:#fff;border-radius:18px;padding:18px 20px 18px 74px;margin-bottom:14px;position:relative;box-shadow:0 4px 16px rgba(0,0,0,.05);transition:.3s}
+.steps li:hover{transform:translateX(8px)}
+.steps li::before{content:counter(s);position:absolute;left:18px;top:50%;transform:translateY(-50%);width:42px;height:42px;border-radius:50%;background:var(--coral);color:#fff;font-weight:700;display:grid;place-items:center;font-family:'Fraunces',serif;font-size:1.2rem}
+.note{font-size:.9rem;color:var(--muted);margin-top:14px}
+.ul{list-style:none;margin:16px 0 22px}
+.ul li{padding-left:30px;position:relative;margin-bottom:8px}
+.ul li::before{content:"✓";position:absolute;left:0;color:var(--teal);font-weight:700}
+/* team */
+.team .card{text-align:center;padding:0;overflow:hidden}
+.ph{height:230px;background:linear-gradient(135deg,#bfe6df,#f7dca0);display:grid;place-items:center;font-size:4rem;transition:.5s}
+.ph img{width:100%;height:100%;object-fit:cover}
+.card:hover .ph{filter:saturate(1.2)}
+.team .in{padding:22px 24px 28px}
+.role{color:var(--coral);font-weight:700;font-size:.9rem;margin-bottom:8px}
+/* rent */
+.rent{background:linear-gradient(135deg,var(--teal-d),var(--teal));color:#fff;border-radius:34px;padding:56px;display:grid;grid-template-columns:1.3fr .7fr;gap:40px;align-items:center;position:relative;overflow:hidden}
+.rent::after{content:"";position:absolute;width:260px;height:260px;border-radius:50%;background:rgba(255,255,255,.08);right:-60px;top:-80px}
+.rent p{opacity:.92;margin-bottom:16px}
+.rent .ul li::before{color:var(--sun)}
+.rent .box{background:#fff;color:var(--ink);border-radius:24px;padding:28px;position:relative;z-index:2;text-align:center}
+.rent .btn{background:var(--coral);box-shadow:none}
+/* faq */
+details{background:#fff;border-radius:16px;padding:18px 22px;margin-bottom:12px;box-shadow:0 3px 14px rgba(0,0,0,.05);transition:.3s}
+details[open]{box-shadow:0 10px 26px rgba(31,138,130,.15)}
+summary{cursor:pointer;font-weight:700;list-style:none;display:flex;justify-content:space-between;gap:12px}
+summary::after{content:"+";font-size:1.5rem;color:var(--coral);transition:.3s;line-height:1}
+details[open] summary::after{transform:rotate(45deg)}
+details p{color:var(--muted);margin-top:10px}
+/* contact */
+.ct{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:24px}
+.ct .card h3{font-size:1.1rem}
+.ct a.l{color:var(--teal-d);font-weight:700;display:block}
+.ct a.l:hover{color:var(--coral)}
+.map{margin-top:24px;border-radius:var(--r);overflow:hidden;min-height:260px;background:var(--mint);display:grid;place-items:center;color:var(--muted);text-align:center;padding:20px}
+footer{background:var(--ink);color:#cfdcdb;text-align:center;padding:34px 0;font-size:.92rem}
+/* reveal */
+.rv{opacity:0;transform:translateY(34px);transition:opacity .8s ease,transform .8s ease}
+.rv.in{opacity:1;transform:none}
+.d1{transition-delay:.12s}.d2{transition-delay:.24s}.d3{transition-delay:.36s}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}}
+@media(max-width:860px){
+ .hero .wrap,.two,.rent{grid-template-columns:1fr}
+ .hv{display:none}.sg{grid-template-columns:repeat(2,1fr)}.rent{padding:34px 24px}
+ .burger{display:block}
+ .links{position:absolute;top:100%;left:0;right:0;background:#fbfaf6;flex-direction:column;padding:22px;gap:16px;transform:translateY(-130%);transition:.4s;box-shadow:0 10px 20px rgba(0,0,0,.08);z-index:-1}
+ .links.o{transform:none}
+ section{padding:64px 0}
+}
+</style>
+</head>
+<body>
+
+<nav id="nav"><div class="wrap">
+ <a href="#top" class="logo">ACTIV<span>.</span></a>
+ <button class="burger" id="bg" aria-label="Menu">☰</button>
+ <div class="links" id="lk">
+  <a href="#oferta">Oferta</a><a href="#wczesne">Wczesne wspomaganie</a><a href="#zespol">Zespół</a><a href="#gabinety">Wynajem gabinetów</a><a href="#faq">FAQ</a>
+  <a href="#kontakt" class="btn">Kontakt</a>
+ </div>
+</div></nav>
+
+<header class="hero" id="top">
+ <div class="blob b1"></div><div class="blob b2"></div><div class="blob b3"></div>
+ <div class="wrap">
+  <div>
+   <span class="tag">Niepubliczna Poradnia Psychologiczno-Pedagogiczna</span>
+   <h1>Wspieramy dzieci w <em>rozwoju</em>, a rodziców w drodze</h1>
+   <p>Zespół psychologów, pedagogów i fizjoterapeutów, który z troską i cierpliwością pomaga dzieciom z różnymi trudnościami rozwojowymi.</p>
+   <div class="cta"><a href="#kontakt" class="btn">Umów się telefonicznie</a><a href="#oferta" class="btn o">Poznaj ofertę</a></div>
+  </div>
+  <div class="hv"><div class="c"><i>🧸</i>Wczesne wspomaganie</div><div class="c"><i>💬</i>Terapia i diagnoza</div><div class="c"><i>🌱</i>Rehabilitacja</div></div>
+ </div>
+</header>
+
+<!-- ZMIEŃ: liczby na prawdziwe -->
+<div class="stats"><div class="wrap"><div class="sg rv">
+ <div><b data-n="15" data-s="+">0</b>specjalistów</div>
+ <div><b data-n="500" data-s="+">0</b>dzieci pod opieką</div>
+ <div><b data-n="10" data-s="+">0</b>lat doświadczenia</div>
+ <div><b data-n="100" data-s="%">0</b>zaangażowania</div>
+</div></div></div>
+
+<section id="oferta"><div class="wrap">
+ <span class="tag rv">Oferta</span><h2 class="rv">W czym możemy pomóc</h2>
+ <p class="lead rv">Pracujemy indywidualnie, dopasowując zajęcia do potrzeb i tempa każdego dziecka.</p>
+ <div class="grid">
+  <div class="card rv"><div class="ico">🧸</div><h3>Wczesne wspomaganie rozwoju</h3><p>Zajęcia dla dzieci od wykrycia niepełnosprawności lub zaburzeń do rozpoczęcia nauki w szkole.</p></div>
+  <div class="card rv d1"><div class="ico">🧠</div><h3>Konsultacje i terapia psychologiczna</h3><p>Wsparcie dla dzieci, młodzieży i rodziców w trudnościach emocjonalnych i rozwojowych.</p></div>
+  <div class="card rv d2"><div class="ico">🤸</div><h3>Fizjoterapia i integracja sensoryczna</h3><p>Usprawnianie ruchowe oraz terapia zaburzeń przetwarzania bodźców.</p></div>
+  <div class="card rv"><div class="ico">🗣️</div><h3>Terapia logopedyczna</h3><p>Diagnoza i stymulacja rozwoju mowy oraz komunikacji.</p></div>
+  <div class="card rv d1"><div class="ico">📚</div><h3>Terapia pedagogiczna</h3><p>Pomoc w trudnościach w nauce, np. dysleksji, i wzmacnianie umiejętności szkolnych.</p></div>
+  <div class="card rv d2"><div class="ico">👪</div><h3>Wsparcie rodziców</h3><p>Porady, instruktaż pracy z dzieckiem w domu i rozmowy o potrzebach całej rodziny.</p></div>
+ </div>
+ <p class="note rv">Szczegółowa lista zajęć i terminy: telefonicznie. <!-- ZMIEŃ: dopasuj usługi do rzeczywistej oferty --></p>
+</div></section>
+
+<section id="wczesne" class="alt"><div class="wrap two">
+ <div class="rv">
+  <span class="tag" style="background:#fff">Wczesne wspomaganie</span>
+  <h2>Czym jest wczesne wspomaganie rozwoju?</h2>
+  <p>To systematyczna pomoc dla małych dzieci z niepełnosprawnością lub zaburzeniami rozwoju. Im wcześniej zaczniemy, tym większa szansa na rozwinięcie potencjału dziecka.</p>
+  <ul class="ul">
+   <li>zajęcia prowadzone indywidualnie lub w małych grupach,</li>
+   <li>praca zespołu specjalistów: psychologa, pedagoga, fizjoterapeuty, logopedy,</li>
+   <li>stały kontakt i wskazówki dla rodziców,</li>
+   <li>dla dzieci od urodzenia do rozpoczęcia nauki w szkole.</li>
+  </ul>
+ </div>
+ <div class="rv d1">
+  <h3 style="margin-bottom:16px">Jak się do nas dostać?</h3>
+  <ol class="steps">
+   <li>Zadzwoń do nas i opowiedz o dziecku.</li>
+   <li>Uzyskaj opinię o potrzebie wczesnego wspomagania rozwoju z publicznej poradni psychologiczno-pedagogicznej (tzw. zespół orzekający).</li>
+   <li>Ustalamy termin, dobieramy specjalistów i plan zajęć.</li>
+   <li>Rozpoczynamy pracę, a Ty jesteś z nami na każdym kroku.</li>
+  </ol>
+  <p class="note">Nie wiesz, jak uzyskać opinię? Pomożemy – zadzwoń. <!-- ZMIEŃ: zweryfikuj procedurę z tatą --></p>
+ </div>
+</div></section>
+
+<section id="zespol" class="team"><div class="wrap">
+ <span class="tag rv">Zespół</span><h2 class="rv">Poznaj naszych specjalistów</h2>
+ <p class="lead rv">Ludzie z pasją, którzy na co dzień pracują z dziećmi.</p>
+ <div class="grid">
+  <!-- ZMIEŃ: powtórz blok dla każdej osoby. Zdjęcie: <img src="img/anna.jpg" alt="Imię"> zamiast emoji -->
+  <div class="card rv"><div class="ph">👩‍⚕️</div><div class="in"><h3>Imię Nazwisko</h3><div class="role">Psycholog</div><p>Krótki opis: wykształcenie, doświadczenie, obszary pracy i podejście do dzieci.</p></div></div>
+  <div class="card rv d1"><div class="ph">🧑‍🏫</div><div class="in"><h3>Imię Nazwisko</h3><div class="role">Pedagog specjalny</div><p>Krótki opis: wykształcenie, doświadczenie, obszary pracy i podejście do dzieci.</p></div></div>
+  <div class="card rv d2"><div class="ph">🧑‍⚕️</div><div class="in"><h3>Imię Nazwisko</h3><div class="role">Fizjoterapeuta</div><p>Krótki opis: wykształcenie, doświadczenie, obszary pracy i podejście do dzieci.</p></div></div>
+  <div class="card rv"><div class="ph">👩‍🏫</div><div class="in"><h3>Imię Nazwisko</h3><div class="role">Logopeda</div><p>Krótki opis: wykształcenie, doświadczenie, obszary pracy i podejście do dzieci.</p></div></div>
+ </div>
+</div></section>
+
+<section id="gabinety" style="padding-top:30px"><div class="wrap">
+ <div class="rent rv">
+  <div style="position:relative;z-index:2">
+   <span class="tag">Dla specjalistów</span>
+   <h2>Wynajmij gabinet w ACTIV</h2>
+   <p>Jesteś fizjoterapeutą, psychologiem, logopedą lub terapeutą i szukasz miejsca do pracy z pacjentami? Wynajmujemy w pełni przygotowane gabinety w przyjaznej atmosferze.</p>
+   <ul class="ul"><li>gabinety dostosowane do pracy z dziećmi,</li><li>elastyczne godziny wynajmu,</li><li>pacjenci i współpraca z zespołem poradni,</li><li>dogodna lokalizacja przy ul. Miłkowskiego.</li></ul>
+  </div>
+  <div class="box">
+   <p style="margin-bottom:6px;font-weight:700">Wynajem i warunki</p>
+   <h3 style="margin-bottom:10px">Grzegorz Gębala</h3>
+   <p style="color:var(--muted);font-size:.95rem;margin-bottom:16px">Zadzwoń lub napisz, a ustalimy szczegóły.</p>
+   <a class="btn" href="tel:+48000000000">📞 Zadzwoń</a>
+  </div>
+ </div>
+</div></section>
+
+<section id="faq" class="alt"><div class="wrap" style="max-width:800px">
+ <span class="tag rv" style="background:#fff">FAQ</span><h2 class="rv">Najczęstsze pytania</h2><br>
+ <div class="rv"><details><summary>Jak umówić wizytę?</summary><p>Obecnie rejestracja odbywa się telefonicznie. Zadzwoń pod numer podany w zakładce Kontakt.</p></details>
+ <details><summary>Czy potrzebne jest skierowanie?</summary><p>Na wczesne wspomaganie potrzebna jest opinia z poradni publicznej. Na konsultacje i terapię zwykle nie – zapytaj nas telefonicznie.</p></details>
+ <details><summary>Ile trwają i ile kosztują zajęcia?</summary><p>Czas i cena zależą od rodzaju zajęć. Aktualny cennik podamy telefonicznie. <!-- ZMIEŃ: wpisz cennik --></p></details>
+ <details><summary>Czy rodzic może być obecny na zajęciach?</summary><p>Tak, w wielu przypadkach zachęcamy do tego, a specjaliści pokazują, jak ćwiczyć z dzieckiem w domu.</p></details></div>
+</div></section>
+
+<section id="kontakt"><div class="wrap">
+ <span class="tag rv">Kontakt</span><h2 class="rv">Skontaktuj się z nami</h2>
+ <p class="lead rv">Rejestracja i pytania: telefonicznie.</p>
+ <div class="ct">
+  <div class="card rv"><div class="ico">👤</div><h3>Grzegorz Gębala</h3><p>Rejestracja, wynajem gabinetów, sprawy ogólne</p><br>
+   <a class="l" href="tel:+48000000000">📞 +48 000 000 000</a><a class="l" href="mailto:kontakt@example.pl">✉️ kontakt@example.pl</a></div>
+  <!-- ZMIEŃ: numer i mail -->
+  <div class="card rv d1"><div class="ico">📍</div><h3>Adres</h3><p>Niepubliczna Poradnia Psychologiczno-Pedagogiczna ACTIV<br>ul. Miłkowskiego <!-- ZMIEŃ: numer, kod, miasto --></p></div>
+  <div class="card rv d2"><div class="ico">🕒</div><h3>Godziny pracy</h3><p>Pon–Pt: 8:00–18:00<br>Sobota: wg ustaleń <!-- ZMIEŃ --></p></div>
+ </div>
+ <div class="map rv">Tu pojawi się mapa dojazdu (po dodaniu dokładnego adresu osadzimy Google Maps).</div>
+</div></section>
+
+<footer>© <span id="y"></span> Niepubliczna Poradnia Psychologiczno-Pedagogiczna ACTIV · ul. Miłkowskiego</footer>
+
+<script>
+const nav=document.getElementById('nav'),lk=document.getElementById('lk');
+addEventListener('scroll',()=>nav.classList.toggle('s',scrollY>40));
+document.getElementById('bg').onclick=()=>lk.classList.toggle('o');
+lk.querySelectorAll('a').forEach(a=>a.onclick=()=>lk.classList.remove('o'));
+document.getElementById('y').textContent=new Date().getFullYear();
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.15});
+document.querySelectorAll('.rv').forEach(el=>io.observe(el));
+const co=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;co.unobserve(e.target);
+ e.target.querySelectorAll('[data-n]').forEach(b=>{const n=+b.dataset.n,t0=performance.now();
+ (function f(t){const p=Math.min((t-t0)/1600,1);b.textContent=Math.round(n*(1-Math.pow(1-p,3)))+b.dataset.s;if(p<1)requestAnimationFrame(f)})(t0)})}),{threshold:.4});
+document.querySelectorAll('.sg').forEach(el=>co.observe(el));
+</script>
+</body>
+</html>
